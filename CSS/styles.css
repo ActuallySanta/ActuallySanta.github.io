@@ -108,6 +108,11 @@
   margin-top: 0.25rem;
 }
 
+/* Contribution role headers on the project pages */
+.card-header-title {
+  font-size: 1.5rem;
+}
+
 /* Keep linked contributions clear of the fixed navbar */
 .section.box[id] {
   scroll-margin-top: 4.5rem;
