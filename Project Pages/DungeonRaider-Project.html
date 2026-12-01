@@ -163,10 +163,10 @@
       <div class="column">
         <h2 class="title has-text-centered">Tech Used</h2>
         <ul class="has-text-centered">
-          <li>Monogame</li>
-          <li>C#</li>
-          <li>Notion</li>
-          <li>Aseprite</li>
+          <li><span class="icon-text"><span class="icon"><i class="fa-solid fa-gamepad"></i></span><span>Monogame</span></span></li>
+          <li><span class="icon-text"><span class="icon"><i class="fa-solid fa-code"></i></span><span>C#</span></span></li>
+          <li><span class="icon-text"><span class="icon"><i class="fa-brands fa-notion"></i></span><span>Notion</span></span></li>
+          <li><span class="icon-text"><span class="icon"><i class="fa-solid fa-paintbrush"></i></span><span>Aseprite</span></span></li>
         </ul>
       </div>
       <div class="column">
@@ -179,89 +179,13 @@
       </div>
     </section>
 
-    <!--Project Description-->
-    <section class="section">
-      <div class="container">
-        <h2 class="title">Project Description</h2>
-        <br />
-        <p class="subtitle">
-          Made over the course of a month with two teammates for the final
-          project of my IGME 106 class: Problem Solving with Data Structures &
-          Algorithms
-
-          <br />
-          <br />
-
-          Forced to fulfill a never-ending quota thrust upon you by your late
-          father's debtors (you should really have your lawyers look into that I
-          don't think it's legal), you descend into the magical dungeon filled
-          with foul monsters but also valuable gold.
-
-          <br />
-          <br />
-
-          While you're down there you may encounter a mysterious shop run by a
-          shadowy figure that may sell you items and abilities in exchange for
-          some of the loot that you've collected so far...
-        </p>
-      </div>
-    </section>
-
-    <!--Screenshots-->
-    <section class="section">
-      <h2 class="title">Screenshots</h2>
-      <div class="columns">
-        <div class="column section">
-          <figure>
-            <img
-              src="../Media/Game-Screenshots/Dungeon-Raider/Screenshot-1.png"
-              alt=""
-              class="image is-4by3"
-            />
-            <figcaption class="py-4">
-              The title screen that appears when the game is opened, all UI
-              elements were made from scratch.
-            </figcaption>
-          </figure>
-        </div>
-        <div class="column section">
-          <figure>
-            <img
-              src="../Media/Game-Screenshots/Dungeon-Raider/Screenshot-2.png"
-              alt=""
-              class="image is-4by3"
-            />
-            <figcaption class="py-4">
-              The shop area where the player can buy items to help them in
-              future runs using money that they accquired during their runs
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="column section">
-          <figure>
-            <img
-              src="../Media/Game-Screenshots/Dungeon-Raider/Screenshot-3.png"
-              alt=""
-              class="image is-4by3"
-            />
-            <figcaption class="py-4">
-              The starting room where the player appears at the beginning of the
-              game. The map is fully enabled in this version and the exit door
-              is visible in the room as well, along with doors to other rooms
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
     <!--Contributions-->
     <section class="section">
-      <h2 class="title">Contributions</h2>
+      <h2 class="title has-text-centered">Contributions</h2>
       <div class="columns">
         <div class="card column">
           <header class="card-header">
-            <h3 class="card-header-title">Project Lead</h3>
+            <h3 class="card-header-title is-centered">Project Lead</h3>
           </header>
           <div class="card-content">
             <ul>
@@ -285,11 +209,11 @@
 
         <div class="card column">
           <header class="card-header">
-            <h3 class="card-header-title">Programmer</h3>
+            <h3 class="card-header-title is-centered">Programmer</h3>
           </header>
           <div class="card-content">
             <ul>
-              <li class="section box">
+              <li class="section box" id="game-object-infrastructure">
                 <h3 class="subtitle">Game Object Infrastructure</h3>
                 <p>
                   Since the Monogame framework does not implicitly come with
@@ -299,7 +223,7 @@
                 </p>
               </li>
 
-              <li class="section box">
+              <li class="section box" id="game-state-system">
                 <h3 class="subtitle">Game State System</h3>
                 <p>
                   Created a system for transitioning between the games multiple
@@ -312,7 +236,7 @@
                 </p>
               </li>
 
-              <li class="section box">
+              <li class="section box" id="ui-objects">
                 <h3 class="subtitle">UI Objects</h3>
                 <p>
                   Implemented all the UI objects used for Menus and overlays,
@@ -320,7 +244,7 @@
                 </p>
               </li>
 
-              <li class="section box">
+              <li class="section box" id="menus">
                 <h3 class="subtitle">Menus</h3>
                 <p>
                   Designed all the menus in the game using the aformentioned UI
@@ -328,7 +252,7 @@
                 </p>
               </li>
 
-              <li class="section box">
+              <li class="section box" id="shop-mechanic">
                 <h3 class="subtitle">Shop Mechanic</h3>
                 <p>
                   Included a shop system where the player could spend their
@@ -343,7 +267,7 @@
 
         <div class="card column">
           <header class="card-header">
-            <h3 class="card-header-title">Artist</h3>
+            <h3 class="card-header-title is-centered">Artist</h3>
           </header>
           <div class="card-content">
             <ul>
@@ -388,6 +312,82 @@
               </li>
             </ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Project Description-->
+    <section class="section">
+      <div class="container">
+        <h2 class="title has-text-centered">Project Description</h2>
+        <br />
+        <p class="subtitle">
+          Made over the course of a month with two teammates for the final
+          project of my IGME 106 class: Problem Solving with Data Structures &
+          Algorithms
+
+          <br />
+          <br />
+
+          Forced to fulfill a never-ending quota thrust upon you by your late
+          father's debtors (you should really have your lawyers look into that I
+          don't think it's legal), you descend into the magical dungeon filled
+          with foul monsters but also valuable gold.
+
+          <br />
+          <br />
+
+          While you're down there you may encounter a mysterious shop run by a
+          shadowy figure that may sell you items and abilities in exchange for
+          some of the loot that you've collected so far...
+        </p>
+      </div>
+    </section>
+
+    <!--Screenshots-->
+    <section class="section">
+      <h2 class="title has-text-centered">Screenshots</h2>
+      <div class="columns">
+        <div class="column section">
+          <figure>
+            <img
+              src="../Media/Game-Screenshots/Dungeon-Raider/Screenshot-1.png"
+              alt=""
+              class="image is-4by3"
+            />
+            <figcaption class="py-4">
+              The title screen that appears when the game is opened, all UI
+              elements were made from scratch.
+            </figcaption>
+          </figure>
+        </div>
+        <div class="column section">
+          <figure>
+            <img
+              src="../Media/Game-Screenshots/Dungeon-Raider/Screenshot-2.png"
+              alt=""
+              class="image is-4by3"
+            />
+            <figcaption class="py-4">
+              The shop area where the player can buy items to help them in
+              future runs using money that they accquired during their runs
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="column section">
+          <figure>
+            <img
+              src="../Media/Game-Screenshots/Dungeon-Raider/Screenshot-3.png"
+              alt=""
+              class="image is-4by3"
+            />
+            <figcaption class="py-4">
+              The starting room where the player appears at the beginning of the
+              game. The map is fully enabled in this version and the exit door
+              is visible in the room as well, along with doors to other rooms
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

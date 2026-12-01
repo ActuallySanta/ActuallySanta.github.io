@@ -15,7 +15,7 @@ Santiago Benitez-Fernandez's game-dev portfolio: a static site with plain HTML, 
 - `index.html` is the home page: a hero, an About section, and a Bulma `fixed-grid featured-projects-grid` of project cards. Each card links to its project page and to the game's external page (itch.io, etc.).
 - `Project Pages/<Name>-Project.html` has one page per game. All pages follow the same section layout: a hero with a play link, a "Tech Used / Skills Utilized" box, a description, screenshots, and Contributions cards (one card per role).
 - `CSS/styles.css` holds custom styles. Bulma variables are overridden on `:root`, followed by responsive breakpoints and card-grid rules.
-- `JS/index.js` is loaded by every page. It toggles the burger menu, opens the Projects dropdown on click (mobile only, ≤1023px; desktop uses Bulma's hover), and sets every card in `.featured-projects-grid` / `.project-grid` to the height of the tallest one on load and resize.
+- `JS/index.js` is loaded by every page. It toggles the burger menu, and opens the Projects dropdown on click (mobile only, ≤1023px; desktop uses Bulma's hover). Project cards are deliberately not equal height: each card sizes to its own content so the gap above the footer is the same on every card.
 - `Media/` holds icons, favicons, the resume PDF, and `Game-Screenshots/<Game>/`. Folder names are not consistent (for example `SpaceState-Ouroboros`, `Tuxedo-TIm`), so copy existing paths exactly.
 - `Todo.json` is an empty stub and is not used by the site.
 

@@ -42,6 +42,82 @@
   --bulma-white-l: 93.7%;
 }
 
+/* Project tiles on the home page */
+.grid > .card {
+  align-self: start;
+}
+
+.grid > .card > .card-content {
+  padding-bottom: 0.75rem;
+}
+
+.project-meta {
+  display: flex;
+  align-items: center;
+}
+
+.grid > .card > .card-header {
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 0;
+  padding: 1rem 1.5rem 0;
+}
+
+.grid > .card > .card-content,
+.grid > .card .card-footer-item {
+  text-align: center;
+}
+
+.grid > .card .tags,
+.project-meta {
+  justify-content: center;
+}
+
+.grid > .card .card-footer-item {
+  gap: 0.25rem;
+}
+
+/* Godot logo, tinted to the surrounding text color like a Font Awesome icon */
+.godot-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  -webkit-mask: url(../Media/godot-icon.svg) center / contain no-repeat;
+  mask: url(../Media/godot-icon.svg) center / contain no-repeat;
+}
+
+.grid > .card .tags .tag {
+  height: auto;
+  padding: 0.35em 0.85em;
+  gap: 0.35em;
+}
+
+.grid > .card .tags .tag .icon {
+  margin: 0;
+  width: auto;
+  height: auto;
+}
+
+.project-contribs {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.project-contribs li + li {
+  margin-top: 0.25rem;
+}
+
+/* Contribution role headers on the project pages */
+.card-header-title {
+  font-size: 1.5rem;
+}
+
+/* Keep linked contributions clear of the fixed navbar */
+.section.box[id] {
+  scroll-margin-top: 4.5rem;
+}
+
 @media screen and (max-width: 768px) {
   .section {
     padding-left: 1rem;
@@ -114,27 +190,6 @@
   }
 }
 
-.project-grid .grid {
-  align-items: stretch;
-  grid-auto-rows: 1fr;
-}
-
-.project-grid .card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-}
-
-.featured-projects-grid .card {
-  display: flex;
-  flex-direction: column;
-}
-
-.project-grid .card-content,
-.featured-projects-grid .card-content {
-  flex-grow: 1;
-}
-
 .featured-projects-grid {
   max-width: 768px;
   margin-left: auto;
@@ -144,12 +199,7 @@
 .featured-projects-grid .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: stretch;
   justify-content: center;
-}
-
-.featured-projects-grid .card {
-  height: 100%;
 }
 
 /* Desktop/tablet: same-shaped cover images so card titles line up */
@@ -179,10 +229,6 @@
   .featured-projects-grid .card-header {
     justify-content: center;
     text-align: center;
-  }
-
-  .featured-projects-grid .card {
-    height: auto;
   }
 }
 

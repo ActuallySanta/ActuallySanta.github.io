@@ -8,29 +8,6 @@ const setProjectsDropdownState = (isOpen) => {
   projectsToggle.setAttribute("aria-expanded", String(isOpen));
 };
 
-// Equalize card heights within each grid separately, so the larger
-// featured cards don't stretch the "Other Projects" cards.
-const equalizeProjectCards = () => {
-  document
-    .querySelectorAll(".featured-projects-grid, .project-grid")
-    .forEach((grid) => {
-      const projectCards = grid.querySelectorAll(".card");
-      if (projectCards.length === 0) return;
-
-      projectCards.forEach((card) => {
-        card.style.height = "auto";
-      });
-
-      const tallestCard = Math.max(
-        ...Array.from(projectCards, (card) => card.offsetHeight),
-      );
-
-      projectCards.forEach((card) => {
-        card.style.height = `${tallestCard}px`;
-      });
-    });
-};
-
 burgerIcon.addEventListener("click", () => {
   navbarMenu.classList.toggle("is-active");
   burgerIcon.classList.toggle("is-active");
@@ -62,6 +39,3 @@ document.addEventListener("keydown", (event) => {
     setProjectsDropdownState(false);
   }
 });
-
-window.addEventListener("load", equalizeProjectCards);
-window.addEventListener("resize", equalizeProjectCards);
