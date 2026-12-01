@@ -73,6 +73,10 @@
   justify-content: center;
 }
 
+.grid > .card .card-footer-item {
+  gap: 0.25rem;
+}
+
 .grid > .card .tags .tag {
   height: auto;
   padding: 0.35em 0.85em;
