@@ -44,12 +44,11 @@
 
 /* Project tiles on the home page */
 .grid > .card {
-  display: flex;
-  flex-direction: column;
+  align-self: start;
 }
 
 .grid > .card > .card-content {
-  flex-grow: 1;
+  padding-bottom: 0.75rem;
 }
 
 .project-meta {
@@ -57,10 +56,38 @@
   align-items: center;
 }
 
+.grid > .card > .card-header {
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 0;
+  padding: 1rem 1.5rem 0;
+}
+
+.grid > .card > .card-content,
+.grid > .card .card-footer-item {
+  text-align: center;
+}
+
+.grid > .card .tags,
+.project-meta {
+  justify-content: center;
+}
+
+.grid > .card .tags .tag {
+  height: auto;
+  padding: 0.35em 0.85em;
+  gap: 0.35em;
+}
+
+.grid > .card .tags .tag .icon {
+  margin: 0;
+  width: auto;
+  height: auto;
+}
+
 .project-contribs {
-  list-style: disc;
+  list-style: none;
   margin-top: 1rem;
-  margin-left: 2.25rem;
 }
 
 .project-contribs li + li {
