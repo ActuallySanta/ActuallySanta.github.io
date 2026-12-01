@@ -77,6 +77,16 @@
   gap: 0.25rem;
 }
 
+/* Godot logo, tinted to the surrounding text color like a Font Awesome icon */
+.godot-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  -webkit-mask: url(../Media/godot-icon.svg) center / contain no-repeat;
+  mask: url(../Media/godot-icon.svg) center / contain no-repeat;
+}
+
 .grid > .card .tags .tag {
   height: auto;
   padding: 0.35em 0.85em;
