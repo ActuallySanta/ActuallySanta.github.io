@@ -41,3 +41,39 @@
   --bulma-white-s: 93.8%;
   --bulma-white-l: 93.7%;
 }
+
+/* Project tiles on the home page */
+.grid > .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid > .card > .card-content {
+  flex-grow: 1;
+}
+
+.project-label {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.project-meta {
+  display: flex;
+  align-items: center;
+}
+
+.project-contribs {
+  list-style: disc;
+  margin-left: 2.25rem;
+}
+
+.project-contribs li + li {
+  margin-top: 0.25rem;
+}
+
+/* Keep linked contributions clear of the fixed navbar */
+.section.box[id] {
+  scroll-margin-top: 4.5rem;
+}
