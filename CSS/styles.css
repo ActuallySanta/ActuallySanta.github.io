@@ -117,3 +117,146 @@
 .section.box[id] {
   scroll-margin-top: 4.5rem;
 }
+
+@media screen and (max-width: 768px) {
+  .section {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .project-section-title {
+    font-size: 1.5rem;
+  }
+
+  .navbar-menu .buttons,
+  .card-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navbar-menu .navbar-end {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .navbar-menu .navbar-end .navbar-item {
+    width: auto;
+  }
+
+  .navbar-menu .button,
+  .card-footer-item {
+    width: 100%;
+  }
+
+  .hero .media {
+    gap: 1rem;
+  }
+
+  .hero .media-left {
+    margin-right: 0;
+  }
+
+  .hero .title.is-1 {
+    font-size: 2.25rem;
+  }
+
+  .hero-body.columns,
+  .section.container.columns {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .hero-body.columns {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .navbar-item.has-dropdown .navbar-dropdown {
+    display: none;
+  }
+
+  .navbar-item.has-dropdown.is-active .navbar-dropdown {
+    display: block;
+  }
+
+  #projects-toggle::after {
+    transition: transform 0.2s ease;
+  }
+
+  #projects-dropdown.is-active #projects-toggle::after {
+    transform: rotate(-135deg) !important;
+  }
+}
+
+.featured-projects-grid {
+  max-width: 768px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.featured-projects-grid .grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-content: center;
+}
+
+/* Desktop/tablet: same-shaped cover images so card titles line up */
+@media screen and (min-width: 769px) {
+  .project-grid .card-image img,
+  .featured-projects-grid .card-image img {
+    aspect-ratio: 5 / 4;
+    object-fit: contain;
+  }
+
+  .project-grid .card-header,
+  .featured-projects-grid .card-header {
+    padding: 0.75rem 1.5rem 0;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .featured-projects-grid {
+    max-width: none;
+  }
+
+  .featured-projects-grid .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-grid .card-header,
+  .featured-projects-grid .card-header {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .hero .profile-hero {
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .profile-hero .media-left {
+    margin-bottom: 2rem;
+    margin-right: 0;
+  }
+
+  .profile-hero-text {
+    margin-top: 1rem;
+  }
+
+  .profile-hero .column {
+    flex-basis: auto;
+    padding: 0;
+    width: 100%;
+  }
+
+  .profile-hero .title.is-1 {
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+}
