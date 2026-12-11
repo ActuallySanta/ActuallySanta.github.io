@@ -1,0 +1,361 @@
+<!doctype html>
+<html class="has-navbar-fixed-top" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pocket Guild Project Page</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="../CSS/styles.css" />
+    <link rel="icon" href="../Media/favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <nav
+      class="navbar is-fixed-top"
+      role="navigation"
+      aria-label="main navigation"
+    >
+      <div class="navbar-brand">
+        <a class="navbar-item" href="../index.html">
+          <img src="../Media/favicon-32x32.png" alt="" />
+        </a>
+
+        <a
+          role="button"
+          class="navbar-burger"
+          aria-label="menu"
+          aria-expanded="false"
+          id="burger"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="nav-links" class="navbar-menu">
+        <div class="navbar-start">
+          <a class="navbar-item" href="../index.html"> Home </a>
+
+          <div
+            id="projects-dropdown"
+            class="navbar-item has-dropdown is-hoverable"
+          >
+            <button
+              id="projects-toggle"
+              class="navbar-link"
+              type="button"
+              aria-expanded="false"
+              aria-controls="projects-menu"
+            >
+              Projects
+            </button>
+
+            <div id="projects-menu" class="navbar-dropdown">
+              <a href="PocketGuild-Project.html" class="navbar-item">
+                Pocket Guild
+              </a>
+              <a href="FallenAngel-Project.html" class="navbar-item">
+                Fallen Angel: Revenge Tour
+              </a>
+              <a href="IceTaxi-Project.html" class="navbar-item"> Ice Taxi </a>
+              <a href="TuxedoTim-Project.html" class="navbar-item">
+                Tuxedo Tim: Hands In His Resignation
+              </a>
+
+              <a href="NotRogue-Project.html" class="navbar-item"> NotRogue </a>
+
+              <a href="DLYH-Project.html" class="navbar-item"
+                >Don't Lose Your Head!</a
+              >
+              <a href="DungeonRaider-Project.html" class="navbar-item"
+                >Dungeon Raider</a
+              >
+              <a href="SpaceStationOuroboros-Project.html" class="navbar-item"
+                >Space Station Ouroboros</a
+              >
+              <a href="BloodMoney-Project.html" class="navbar-item"
+                >Blood Money</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="navbar-end">
+          <a
+            href="https://www.linkedin.com/in/santiago-benitez-fernandez"
+            target="_blank"
+            class="navbar-item px-5"
+            ><span class="icon"
+              ><i class="fa-brands fa-linkedin fa-2x"></i> </span
+          ></a>
+
+          <a
+            href="https://genuinesanta.itch.io"
+            target="_blank"
+            class="navbar-item"
+            ><i class="fa-brands fa-itch-io fa-2x"></i>
+          </a>
+
+          <a
+            href="https://github.com/ActuallySanta"
+            class="navbar-item"
+            target="_blank"
+            ><i class="fa-brands fa-github fa-2x"></i
+          ></a>
+        </div>
+        <div class="navbar-item">
+          <div class="buttons">
+            <a
+              class="button is-primary"
+              href="../Media/Santiago Benitez-Fernandez Resume.pdf"
+            >
+              <strong>Resume</strong>
+            </a>
+            <a
+              class="button is-light"
+              href="mailto:SantiBenitezFer@outlook.com"
+            >
+              Contact Me!
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="section hero is-primary is-small">
+      <div
+        class="hero-body columns is-align-items-center is-flex-direction-column-mobile has-text-centered-mobile"
+      >
+        <div class="column is-four-fifths">
+          <h1 class="title">Pocket Guild</h1>
+        </div>
+
+        <div class="has-text-centered column box has-background-light">
+          <h2 class="subtitle">Play the game here!</h2>
+
+          <a
+            href="https://www.santibenfer.com/Fantasy-Guild-Manager/"
+            target="_blank"
+            class="has-text-link"
+            ><i class="fa-solid fa-globe"></i> Pocket Guild (Browser)</a
+          >
+          <br />
+          <a
+            href="https://github.com/ActuallySanta/Fantasy-Guild-Manager"
+            target="_blank"
+            class="has-text-link"
+            ><i class="fa-brands fa-github"></i> GitHub Repo</a
+          >
+        </div>
+      </div>
+    </section>
+    <section class="section container columns box my-6">
+      <div class="column">
+        <h2 class="title has-text-centered">Tech Used</h2>
+        <ul class="has-text-centered">
+          <li><span class="icon-text"><span class="icon"><i class="godot-icon" aria-hidden="true"></i></span><span>Godot Engine</span></span></li>
+          <li><span class="icon-text"><span class="icon"><i class="godot-icon" aria-hidden="true"></i></span><span>GD Script</span></span></li>
+          <li><span class="icon-text"><span class="icon"><i class="fa-brands fa-github"></i></span><span>GitHub Actions</span></span></li>
+          <li><span class="icon-text"><span class="icon"><i class="fa-solid fa-robot"></i></span><span>Claude Code</span></span></li>
+          <li><span class="icon-text"><span class="icon"><i class="fa-solid fa-book"></i></span><span>Obsidian</span></span></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h2 class="title has-text-centered">Skills Utilized</h2>
+        <ul class="has-text-centered">
+          <li>Project Management</li>
+          <li>Systems Design</li>
+          <li>Game Balancing</li>
+          <li>Playtesting</li>
+          <li>Tools Programming</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="title has-text-centered">Contributions</h2>
+      <div class="columns">
+        <div class="card column">
+          <header class="card-header">
+            <h3 class="card-header-title is-centered">Project Manager</h3>
+          </header>
+          <div class="card-content">
+            <ul>
+              <li class="section box" id="meetings">
+                <h3 class="subtitle">Meetings and Notes</h3>
+                <p>
+                  Led the team's meetings to set tasks and priorities for each
+                  iteration, and took notes so everyone had a record of what
+                  was decided and who was doing what.
+                </p>
+              </li>
+              <li class="section box" id="outside-critique">
+                <h3 class="subtitle">Outside Critique</h3>
+                <p>
+                  Reached out to professors and other teachers to play the game
+                  and critique it, then brought their feedback back to the team
+                  to plan the next round of changes.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card column">
+          <header class="card-header">
+            <h3 class="card-header-title is-centered">Game Designer</h3>
+          </header>
+          <div class="card-content">
+            <ul>
+              <li class="section box" id="balance-overhaul">
+                <h3 class="subtitle">Balance Overhaul</h3>
+                <p>
+                  Retuned the whole game: difficulty that climbs each day and
+                  spikes after each boss, injuries that follow the odds,
+                  standing lost on failed quests, hire prices, Hospital fees,
+                  building costs and rarer top-tier gear.
+                </p>
+              </li>
+              <li class="section box" id="iterative-playtesting">
+                <h3 class="subtitle">Iterative Playtesting</h3>
+                <p>
+                  Playtested the game throughout the entire project with a
+                  combination of human and AI playtesters, running live
+                  playtests with people on a regular basis. After each round I
+                  read the feedback for what felt unfair or confusing, tuned
+                  the numbers and tested again until each change held up.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card column">
+          <header class="card-header">
+            <h3 class="card-header-title is-centered">Programmer</h3>
+          </header>
+          <div class="card-content">
+            <ul>
+              <li class="section box" id="hero-system">
+                <h3 class="subtitle">Hero System</h3>
+                <p>
+                  Built the system that loads names, backstories and pronouns
+                  from text files and rolls each recruit's stats, so every hero
+                  in the For Hire pool is different. Heroes get injured, heal,
+                  train and earn Pluck by surviving risky quests, and new
+                  recruits scale with the guild's standing as the run goes on.
+                </p>
+              </li>
+              <li class="section box" id="item-system">
+                <h3 class="subtitle">Item System</h3>
+                <p>
+                  Made the item system: rarity rolls, role-locked gear that
+                  boosts a hero's stats, gear found on quests, and quests that
+                  pay out in items. The best rarities unlock as the guild's
+                  rank rises.
+                </p>
+              </li>
+              <li class="section box" id="ai-playtesters">
+                <h3 class="subtitle">AI Playtesters and Documentation Tool</h3>
+                <p>
+                  Built a bridge scene that lets AI agents play the game,
+                  either by reading its numbers or by taking screenshots and
+                  tapping. Eight personas, from a min-maxer to a first-timer,
+                  play runs and write reports on what felt off. Also built a
+                  tool that keeps an Obsidian vault documenting every script,
+                  function and scene up to date as the code changes.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="title has-text-centered">Project Description</h2>
+        <br />
+        <p class="subtitle">
+          Pocket Guild is a tycoon management mobile game made in Godot for
+          IGME 320: Game Design II. The project was built over the course of a
+          semester with an interdisciplinary team of programmers and
+          artists/musicians. <br />
+          <br />
+          You inherit a failing guild from your late grandfather and have to
+          bring it back from the brink of bankruptcy in order to defeat the
+          Demon King and his generals. <br />
+          <br />
+          Hire and train adventurers as you increase your guild's standing and
+          move on to bigger and harder quests. Spend gold on new blood and
+          items to equip to your guild members as you juggle keeping your
+          adventurers alive with making enough money and increasing your
+          standing.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="title has-text-centered">Screenshots</h2>
+      <div class="columns">
+        <div class="column section">
+          <figure>
+            <img
+              src="../Media/Game-Screenshots/Pocket-Guild/Screenshot-1.png"
+              alt="The Quests tab with today's quests"
+              class="image"
+            />
+            <figcaption class="py-4">
+              A screenshot of the Quest tab where the player assigns members to
+              new adventures
+            </figcaption>
+          </figure>
+        </div>
+        <div class="column section">
+          <figure>
+            <img
+              src="../Media/Game-Screenshots/Pocket-Guild/Screenshot-2.png"
+              alt="The guild roster"
+              class="image"
+            />
+            <figcaption class="py-4">
+              The Members tab, where heroes are hired, trained and healed
+            </figcaption>
+          </figure>
+        </div>
+        <div class="column section">
+          <figure>
+            <img
+              src="../Media/Game-Screenshots/Pocket-Guild/Screenshot-3.png"
+              alt="The item shop"
+              class="image"
+            />
+            <figcaption class="py-4">
+              A screenshot of the Shop menu where the player can buy a random
+              assortment of items to equip to their characters
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <script src="../JS/index.js"></script>
+  </body>
+</html>
